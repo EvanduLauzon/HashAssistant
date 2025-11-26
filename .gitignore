@@ -1,0 +1,4 @@
+logs/
+potfile/
+__pycache__/
+*.pyc
